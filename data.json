@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-07 20:39",
-  "trade_date": "2026-12-07",
+  "updated_at": "2026-12-08 20:34",
+  "trade_date": "2026-12-08",
   "source": "本地全自动",
   "dates": [
-    "11-17",
     "11-18",
     "11-19",
     "11-20",
@@ -17,29 +16,29 @@
     "12-02",
     "12-03",
     "12-04",
-    "12-07"
+    "12-07",
+    "12-08"
   ],
   "indices": [
     {
       "name": "上证指数",
-      "value": 3600.62,
-      "change": -0.5
+      "value": 3639.59,
+      "change": 1.08
     },
     {
       "name": "深证成指",
-      "value": 10599.24,
-      "change": -0.95
+      "value": 10768.18,
+      "change": 1.59
     },
     {
       "name": "创业板指",
-      "value": 2301.07,
-      "change": -2.25
+      "value": 2335.84,
+      "change": 1.51
     }
   ],
   "amount": {
-    "total": 1574319230000.0,
+    "total": 1557740720000.0,
     "history": [
-      1457694600000.0,
       1369702230000.0,
       1305147270000.0,
       1422200420000.0,
@@ -53,18 +52,15 @@
       1818275580000.0,
       1628270310000.0,
       2023260680000.0,
-      1574319230000.0
+      1574319230000.0,
+      1557740720000.0
     ]
   },
   "breadth": {
-    "up": 1546,
-    "down": 3057,
-    "flat": 596,
+    "up": 4434,
+    "down": 291,
+    "flat": 473,
     "history": [
-      [
-        1136,
-        3476
-      ],
       [
         1241,
         3377
@@ -120,16 +116,19 @@
       [
         1546,
         3057
+      ],
+      [
+        4434,
+        291
       ]
     ]
   },
   "limit": {
-    "up": 51,
-    "down": 42,
-    "zb": 23,
-    "sealRate": 68.9,
+    "up": 108,
+    "down": 4,
+    "zb": 25,
+    "sealRate": 81.2,
     "history": [
-      37,
       41,
       23,
       28,
@@ -143,10 +142,10 @@
       85,
       88,
       37,
-      51
+      51,
+      108
     ],
     "downHistory": [
-      67,
       40,
       68,
       58,
@@ -160,10 +159,10 @@
       0,
       15,
       57,
-      42
+      42,
+      4
     ],
     "zbHistory": [
-      20,
       24,
       24,
       7,
@@ -177,10 +176,10 @@
       29,
       27,
       27,
-      23
+      23,
+      25
     ],
     "sealHistory": [
-      64.9,
       63.1,
       48.9,
       80.0,
@@ -194,61 +193,18 @@
       74.6,
       76.5,
       57.8,
-      68.9
+      68.9,
+      81.2
     ]
   },
   "streak": {
     "max": 4,
     "ladder": [
       {
-        "name": "华映科技",
-        "code": "000536",
-        "boards": 4,
-        "change": 10.08,
-        "industry": "光学光电",
-        "concepts": [
-          "光学光电"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "格尔软件",
-        "code": "603232",
-        "boards": 4,
-        "change": 10.02,
-        "industry": "软件开发",
-        "concepts": [
-          "软件开发"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "神州信息",
-        "code": "000555",
-        "boards": 3,
-        "change": 10.0,
-        "industry": "IT服务Ⅱ",
-        "concepts": [
-          "IT服务Ⅱ"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "博菲电气",
-        "code": "001255",
-        "boards": 3,
-        "change": 10.0,
-        "industry": "塑料",
-        "concepts": [
-          "塑料"
-        ],
-        "reason": ""
-      },
-      {
         "name": "电科网安",
         "code": "002268",
-        "boards": 3,
-        "change": 9.99,
+        "boards": 4,
+        "change": 10.0,
         "industry": "计算机设",
         "concepts": [
           "计算机设"
@@ -256,32 +212,10 @@
         "reason": ""
       },
       {
-        "name": "华立股份",
-        "code": "603038",
-        "boards": 2,
-        "change": 10.03,
-        "industry": "装修建材",
-        "concepts": [
-          "装修建材"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "四通股份",
-        "code": "603838",
-        "boards": 2,
-        "change": 10.03,
-        "industry": "家居用品",
-        "concepts": [
-          "家居用品"
-        ],
-        "reason": ""
-      },
-      {
         "name": "捷荣技术",
         "code": "002855",
-        "boards": 2,
-        "change": 9.98,
+        "boards": 3,
+        "change": 9.99,
         "industry": "消费电子",
         "concepts": [
           "消费电子"
@@ -289,9 +223,20 @@
         "reason": ""
       },
       {
+        "name": "华立股份",
+        "code": "603038",
+        "boards": 3,
+        "change": 10.02,
+        "industry": "装修建材",
+        "concepts": [
+          "装修建材"
+        ],
+        "reason": ""
+      },
+      {
         "name": "长虹美菱",
         "code": "000521",
-        "boards": 2,
+        "boards": 3,
         "change": 9.96,
         "industry": "白色家电",
         "concepts": [
@@ -300,120 +245,10 @@
         "reason": ""
       },
       {
-        "name": "金徽酒",
-        "code": "603919",
-        "boards": 2,
-        "change": 10.0,
-        "industry": "白酒Ⅱ",
-        "concepts": [
-          "白酒Ⅱ"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "京蓝科技",
-        "code": "000711",
-        "boards": 1,
-        "change": 10.07,
-        "industry": "环境治理",
-        "concepts": [
-          "环境治理"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "天元智能",
-        "code": "603273",
-        "boards": 1,
-        "change": 9.99,
-        "industry": "工程机械",
-        "concepts": [
-          "工程机械"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "闽发铝业",
-        "code": "002578",
-        "boards": 1,
-        "change": 9.93,
-        "industry": "工业金属",
-        "concepts": [
-          "工业金属"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "共进股份",
-        "code": "603118",
-        "boards": 1,
-        "change": 9.99,
-        "industry": "通信设备",
-        "concepts": [
-          "通信设备"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "远 望 谷",
-        "code": "002161",
-        "boards": 1,
-        "change": 10.0,
-        "industry": "其他电子",
-        "concepts": [
-          "其他电子"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "岩山科技",
-        "code": "002195",
-        "boards": 1,
-        "change": 10.04,
-        "industry": "IT服务Ⅱ",
-        "concepts": [
-          "IT服务Ⅱ"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "华宝股份",
-        "code": "300741",
-        "boards": 1,
-        "change": 20.01,
-        "industry": "化学制品",
-        "concepts": [
-          "化学制品"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "恒丰纸业",
-        "code": "600356",
-        "boards": 1,
-        "change": 9.98,
-        "industry": "造纸",
-        "concepts": [
-          "造纸"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "东易日盛",
-        "code": "002713",
-        "boards": 1,
-        "change": 10.06,
-        "industry": "装修装饰",
-        "concepts": [
-          "装修装饰"
-        ],
-        "reason": ""
-      },
-      {
         "name": "西安饮食",
         "code": "000721",
-        "boards": 1,
-        "change": 10.05,
+        "boards": 2,
+        "change": 9.94,
         "industry": "酒店餐饮",
         "concepts": [
           "酒店餐饮"
@@ -421,21 +256,21 @@
         "reason": ""
       },
       {
-        "name": "星光股份",
-        "code": "002076",
-        "boards": 1,
-        "change": 9.86,
-        "industry": "照明设备",
+        "name": "中央商场",
+        "code": "600280",
+        "boards": 2,
+        "change": 10.06,
+        "industry": "一般零售",
         "concepts": [
-          "照明设备"
+          "一般零售"
         ],
         "reason": ""
       },
       {
         "name": "绿康生化",
         "code": "002868",
-        "boards": 1,
-        "change": 10.01,
+        "boards": 2,
+        "change": 9.98,
         "industry": "动物保健",
         "concepts": [
           "动物保健"
@@ -443,97 +278,9 @@
         "reason": ""
       },
       {
-        "name": "竞业达",
-        "code": "003005",
-        "boards": 1,
-        "change": 10.0,
-        "industry": "IT服务Ⅱ",
-        "concepts": [
-          "IT服务Ⅱ"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "创新医疗",
-        "code": "002173",
-        "boards": 1,
-        "change": 10.01,
-        "industry": "医疗服务",
-        "concepts": [
-          "医疗服务"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "新疆火炬",
-        "code": "603080",
-        "boards": 1,
-        "change": 9.98,
-        "industry": "燃气Ⅱ",
-        "concepts": [
-          "燃气Ⅱ"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "麒盛科技",
-        "code": "603610",
-        "boards": 1,
-        "change": 9.99,
-        "industry": "家居用品",
-        "concepts": [
-          "家居用品"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "昆船智能",
-        "code": "301311",
-        "boards": 1,
-        "change": 20.02,
-        "industry": "通用设备",
-        "concepts": [
-          "通用设备"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "丸美生物",
-        "code": "603983",
-        "boards": 1,
-        "change": 9.99,
-        "industry": "化妆品",
-        "concepts": [
-          "化妆品"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "法尔胜",
-        "code": "000890",
-        "boards": 1,
-        "change": 10.0,
-        "industry": "环保设备",
-        "concepts": [
-          "环保设备"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "民丰特纸",
-        "code": "600235",
-        "boards": 1,
-        "change": 10.1,
-        "industry": "造纸",
-        "concepts": [
-          "造纸"
-        ],
-        "reason": ""
-      },
-      {
         "name": "会稽山",
         "code": "601579",
-        "boards": 1,
+        "boards": 2,
         "change": 9.99,
         "industry": "非白酒",
         "concepts": [
@@ -542,21 +289,32 @@
         "reason": ""
       },
       {
-        "name": "深圳华强",
-        "code": "000062",
-        "boards": 1,
-        "change": 10.01,
-        "industry": "其他电子",
+        "name": "天元智能",
+        "code": "603273",
+        "boards": 2,
+        "change": 9.99,
+        "industry": "工程机械",
         "concepts": [
-          "其他电子"
+          "工程机械"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "新疆火炬",
+        "code": "603080",
+        "boards": 2,
+        "change": 10.0,
+        "industry": "燃气Ⅱ",
+        "concepts": [
+          "燃气Ⅱ"
         ],
         "reason": ""
       },
       {
         "name": "华翔股份",
         "code": "603112",
-        "boards": 1,
-        "change": 10.03,
+        "boards": 2,
+        "change": 9.98,
         "industry": "家电零部",
         "concepts": [
           "家电零部"
@@ -566,6 +324,611 @@
       {
         "name": "新坐标",
         "code": "603040",
+        "boards": 2,
+        "change": 9.99,
+        "industry": "汽车零部",
+        "concepts": [
+          "汽车零部"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "夏厦精密",
+        "code": "001306",
+        "boards": 2,
+        "change": 9.99,
+        "industry": "通用设备",
+        "concepts": [
+          "通用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "鑫科材料",
+        "code": "600255",
+        "boards": 1,
+        "change": 10.08,
+        "industry": "金属新材",
+        "concepts": [
+          "金属新材"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "远程股份",
+        "code": "002692",
+        "boards": 1,
+        "change": 10.15,
+        "industry": "电网设备",
+        "concepts": [
+          "电网设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "诚邦股份",
+        "code": "603316",
+        "boards": 1,
+        "change": 10.04,
+        "industry": "半导体",
+        "concepts": [
+          "半导体"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "黑芝麻",
+        "code": "000716",
+        "boards": 1,
+        "change": 10.04,
+        "industry": "休闲食品",
+        "concepts": [
+          "休闲食品"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "均瑶健康",
+        "code": "605388",
+        "boards": 1,
+        "change": 9.92,
+        "industry": "饮料乳品",
+        "concepts": [
+          "饮料乳品"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "森特股份",
+        "code": "603098",
+        "boards": 1,
+        "change": 9.98,
+        "industry": "专业工程",
+        "concepts": [
+          "专业工程"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "二六三",
+        "code": "002467",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "通信服务",
+        "concepts": [
+          "通信服务"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "泰嘉股份",
+        "code": "002843",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "通用设备",
+        "concepts": [
+          "通用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "银宝山新",
+        "code": "002786",
+        "boards": 1,
+        "change": 9.97,
+        "industry": "专用设备",
+        "concepts": [
+          "专用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "一鸣食品",
+        "code": "605179",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "饮料乳品",
+        "concepts": [
+          "饮料乳品"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "红太阳",
+        "code": "000525",
+        "boards": 1,
+        "change": 10.1,
+        "industry": "农化制品",
+        "concepts": [
+          "农化制品"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "东方海洋",
+        "code": "002086",
+        "boards": 1,
+        "change": 9.98,
+        "industry": "农产品加",
+        "concepts": [
+          "农产品加"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "西昌电力",
+        "code": "600505",
+        "boards": 1,
+        "change": 10.05,
+        "industry": "电力",
+        "concepts": [
+          "电力"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "瑞斯康达",
+        "code": "603803",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "通信设备",
+        "concepts": [
+          "通信设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "利欧股份",
+        "code": "002131",
+        "boards": 1,
+        "change": 9.95,
+        "industry": "通用设备",
+        "concepts": [
+          "通用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "航发科技",
+        "code": "600391",
+        "boards": 1,
+        "change": 9.99,
+        "industry": "航空装备",
+        "concepts": [
+          "航空装备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "创益通",
+        "code": "300991",
+        "boards": 1,
+        "change": 20.01,
+        "industry": "其他电子",
+        "concepts": [
+          "其他电子"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "意华股份",
+        "code": "002897",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "通信设备",
+        "concepts": [
+          "通信设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "好当家",
+        "code": "600467",
+        "boards": 1,
+        "change": 10.07,
+        "industry": "渔业",
+        "concepts": [
+          "渔业"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "百傲化学",
+        "code": "603360",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "农化制品",
+        "concepts": [
+          "农化制品"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "中嘉博创",
+        "code": "000889",
+        "boards": 1,
+        "change": 9.95,
+        "industry": "通信服务",
+        "concepts": [
+          "通信服务"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "上海艾录",
+        "code": "301062",
+        "boards": 1,
+        "change": 19.97,
+        "industry": "包装印刷",
+        "concepts": [
+          "包装印刷"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "川润股份",
+        "code": "002272",
+        "boards": 1,
+        "change": 9.98,
+        "industry": "通用设备",
+        "concepts": [
+          "通用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "深中华A",
+        "code": "000017",
+        "boards": 1,
+        "change": 10.06,
+        "industry": "饰品",
+        "concepts": [
+          "饰品"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "皖通科技",
+        "code": "002331",
+        "boards": 1,
+        "change": 9.96,
+        "industry": "IT服务Ⅱ",
+        "concepts": [
+          "IT服务Ⅱ"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "兰石重装",
+        "code": "603169",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "专用设备",
+        "concepts": [
+          "专用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "欧菲光",
+        "code": "002456",
+        "boards": 1,
+        "change": 10.1,
+        "industry": "光学光电",
+        "concepts": [
+          "光学光电"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "荣丰控股",
+        "code": "000668",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "房地产开",
+        "concepts": [
+          "房地产开"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "博云新材",
+        "code": "002297",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "航空装备",
+        "concepts": [
+          "航空装备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "兆丰股份",
+        "code": "300695",
+        "boards": 1,
+        "change": 20.0,
+        "industry": "汽车零部",
+        "concepts": [
+          "汽车零部"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "风语筑",
+        "code": "603466",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "数字媒体",
+        "concepts": [
+          "数字媒体"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "奥普光电",
+        "code": "002338",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "军工电子",
+        "concepts": [
+          "军工电子"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "爱乐达",
+        "code": "300696",
+        "boards": 1,
+        "change": 20.0,
+        "industry": "航空装备",
+        "concepts": [
+          "航空装备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "四川黄金",
+        "code": "001337",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "贵金属",
+        "concepts": [
+          "贵金属"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "鹿山新材",
+        "code": "603051",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "化学制品",
+        "concepts": [
+          "化学制品"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "合锻智能",
+        "code": "603011",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "专用设备",
+        "concepts": [
+          "专用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "黑牡丹",
+        "code": "600510",
+        "boards": 1,
+        "change": 10.05,
+        "industry": "房地产开",
+        "concepts": [
+          "房地产开"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "麦迪科技",
+        "code": "603990",
+        "boards": 1,
+        "change": 9.98,
+        "industry": "软件开发",
+        "concepts": [
+          "软件开发"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "三祥新材",
+        "code": "603663",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "化学原料",
+        "concepts": [
+          "化学原料"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "奥康国际",
+        "code": "603001",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "服装家纺",
+        "concepts": [
+          "服装家纺"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "中国铀业",
+        "code": "001280",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "小金属",
+        "concepts": [
+          "小金属"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "如通股份",
+        "code": "603036",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "专用设备",
+        "concepts": [
+          "专用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "王子新材",
+        "code": "002735",
+        "boards": 1,
+        "change": 9.97,
+        "industry": "包装印刷",
+        "concepts": [
+          "包装印刷"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "江淮汽车",
+        "code": "600418",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "商用车",
+        "concepts": [
+          "商用车"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "圣龙股份",
+        "code": "603178",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "汽车零部",
+        "concepts": [
+          "汽车零部"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "招金黄金",
+        "code": "000506",
+        "boards": 1,
+        "change": 9.99,
+        "industry": "贵金属",
+        "concepts": [
+          "贵金属"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "学大教育",
+        "code": "000526",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "教育",
+        "concepts": [
+          "教育"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "光明地产",
+        "code": "600708",
+        "boards": 1,
+        "change": 9.79,
+        "industry": "房地产开",
+        "concepts": [
+          "房地产开"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "奥精医疗",
+        "code": "688613",
+        "boards": 1,
+        "change": 19.93,
+        "industry": "医疗器械",
+        "concepts": [
+          "医疗器械"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "哈药股份",
+        "code": "600664",
+        "boards": 1,
+        "change": 10.06,
+        "industry": "化学制药",
+        "concepts": [
+          "化学制药"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "四方新材",
+        "code": "605122",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "水泥",
+        "concepts": [
+          "水泥"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "上海九百",
+        "code": "600838",
+        "boards": 1,
+        "change": 10.04,
+        "industry": "一般零售",
+        "concepts": [
+          "一般零售"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "獐子岛",
+        "code": "002069",
+        "boards": 1,
+        "change": 10.08,
+        "industry": "渔业",
+        "concepts": [
+          "渔业"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "北特科技",
+        "code": "603009",
         "boards": 1,
         "change": 10.0,
         "industry": "汽车零部",
@@ -575,74 +938,217 @@
         "reason": ""
       },
       {
-        "name": "澳洋健康",
-        "code": "002172",
+        "name": "博通集成",
+        "code": "603068",
         "boards": 1,
-        "change": 10.07,
-        "industry": "医疗服务",
+        "change": 10.01,
+        "industry": "半导体",
         "concepts": [
-          "医疗服务"
+          "半导体"
         ],
         "reason": ""
       },
       {
-        "name": "盛视科技",
-        "code": "002990",
+        "name": "瑞芯微",
+        "code": "603893",
         "boards": 1,
-        "change": 9.99,
-        "industry": "计算机设",
+        "change": 10.0,
+        "industry": "半导体",
         "concepts": [
-          "计算机设"
+          "半导体"
         ],
         "reason": ""
       },
       {
-        "name": "世纪鼎利",
-        "code": "300050",
-        "boards": 1,
-        "change": 19.96,
-        "industry": "通信服务",
-        "concepts": [
-          "通信服务"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "中央商场",
-        "code": "600280",
-        "boards": 1,
-        "change": 10.03,
-        "industry": "一般零售",
-        "concepts": [
-          "一般零售"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "若羽臣",
-        "code": "003010",
+        "name": "龙溪股份",
+        "code": "600592",
         "boards": 1,
         "change": 10.02,
-        "industry": "互联网电",
+        "industry": "通用设备",
         "concepts": [
-          "互联网电"
+          "通用设备"
         ],
         "reason": ""
       },
       {
-        "name": "晶科科技",
-        "code": "601778",
+        "name": "襄阳轴承",
+        "code": "000678",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "汽车零部",
+        "concepts": [
+          "汽车零部"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "光洋股份",
+        "code": "002708",
+        "boards": 1,
+        "change": 9.99,
+        "industry": "汽车零部",
+        "concepts": [
+          "汽车零部"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "深圳新星",
+        "code": "603978",
+        "boards": 1,
+        "change": 9.99,
+        "industry": "金属新材",
+        "concepts": [
+          "金属新材"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "海天瑞声",
+        "code": "688787",
+        "boards": 1,
+        "change": 20.0,
+        "industry": "IT服务Ⅱ",
+        "concepts": [
+          "IT服务Ⅱ"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "东方中科",
+        "code": "002819",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "通用设备",
+        "concepts": [
+          "通用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "鸿合科技",
+        "code": "002955",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "光学光电",
+        "concepts": [
+          "光学光电"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "天顺风能",
+        "code": "002531",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "风电设备",
+        "concepts": [
+          "风电设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "瑞鹄模具",
+        "code": "002997",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "汽车零部",
+        "concepts": [
+          "汽车零部"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "威星智能",
+        "code": "002849",
         "boards": 1,
         "change": 10.04,
-        "industry": "电力",
+        "industry": "通用设备",
         "concepts": [
-          "电力"
+          "通用设备"
         ],
         "reason": ""
       },
       {
-        "name": "恒而达",
-        "code": "300946",
+        "name": "西部材料",
+        "code": "002149",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "小金属",
+        "concepts": [
+          "小金属"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "卧龙新能",
+        "code": "600173",
+        "boards": 1,
+        "change": 9.95,
+        "industry": "房地产开",
+        "concepts": [
+          "房地产开"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "国光电器",
+        "code": "002045",
+        "boards": 1,
+        "change": 10.06,
+        "industry": "消费电子",
+        "concepts": [
+          "消费电子"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "士兰微",
+        "code": "600460",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "半导体",
+        "concepts": [
+          "半导体"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "华微电子",
+        "code": "600360",
+        "boards": 1,
+        "change": 9.99,
+        "industry": "半导体",
+        "concepts": [
+          "半导体"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "香江控股",
+        "code": "600162",
+        "boards": 1,
+        "change": 9.88,
+        "industry": "房地产开",
+        "concepts": [
+          "房地产开"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "四创电子",
+        "code": "600990",
+        "boards": 1,
+        "change": 10.01,
+        "industry": "军工电子",
+        "concepts": [
+          "军工电子"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "华辰装备",
+        "code": "300809",
         "boards": 1,
         "change": 20.01,
         "industry": "通用设备",
@@ -652,21 +1158,10 @@
         "reason": ""
       },
       {
-        "name": "家家悦",
-        "code": "603708",
+        "name": "宁波东力",
+        "code": "002164",
         "boards": 1,
-        "change": 10.05,
-        "industry": "一般零售",
-        "concepts": [
-          "一般零售"
-        ],
-        "reason": ""
-      },
-      {
-        "name": "夏厦精密",
-        "code": "001306",
-        "boards": 1,
-        "change": 9.99,
+        "change": 10.0,
         "industry": "通用设备",
         "concepts": [
           "通用设备"
@@ -674,54 +1169,153 @@
         "reason": ""
       },
       {
-        "name": "百润股份",
-        "code": "002568",
+        "name": "长城科技",
+        "code": "603897",
         "boards": 1,
         "change": 10.0,
-        "industry": "非白酒",
+        "industry": "电网设备",
         "concepts": [
-          "非白酒"
+          "电网设备"
         ],
         "reason": ""
       },
       {
-        "name": "惠而浦",
-        "code": "600983",
+        "name": "郑中设计",
+        "code": "002811",
+        "boards": 1,
+        "change": 10.03,
+        "industry": "装修装饰",
+        "concepts": [
+          "装修装饰"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "祥明智能",
+        "code": "301226",
+        "boards": 1,
+        "change": 19.98,
+        "industry": "电机Ⅱ",
+        "concepts": [
+          "电机Ⅱ"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "百洋股份",
+        "code": "002696",
+        "boards": 1,
+        "change": 10.03,
+        "industry": "饲料",
+        "concepts": [
+          "饲料"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "英派斯",
+        "code": "002899",
         "boards": 1,
         "change": 9.99,
-        "industry": "白色家电",
+        "industry": "文娱用品",
         "concepts": [
-          "白色家电"
+          "文娱用品"
         ],
         "reason": ""
       },
       {
-        "name": "伟星新材",
-        "code": "002372",
+        "name": "梦网科技",
+        "code": "002123",
         "boards": 1,
-        "change": 10.05,
-        "industry": "装修建材",
+        "change": 9.97,
+        "industry": "通信服务",
         "concepts": [
-          "装修建材"
+          "通信服务"
         ],
         "reason": ""
       },
       {
-        "name": "巴比食品",
-        "code": "605338",
+        "name": "合肥城建",
+        "code": "002208",
+        "boards": 1,
+        "change": 10.04,
+        "industry": "房地产开",
+        "concepts": [
+          "房地产开"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "金辰股份",
+        "code": "603396",
+        "boards": 1,
+        "change": 10.02,
+        "industry": "光伏设备",
+        "concepts": [
+          "光伏设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "航天发展",
+        "code": "000547",
+        "boards": 1,
+        "change": 10.0,
+        "industry": "军工电子",
+        "concepts": [
+          "军工电子"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "上海机电",
+        "code": "600835",
         "boards": 1,
         "change": 9.99,
-        "industry": "食品加工",
+        "industry": "专用设备",
         "concepts": [
-          "食品加工"
+          "专用设备"
         ],
         "reason": ""
       },
       {
-        "name": "哈三联",
-        "code": "002900",
+        "name": "南宁百货",
+        "code": "600712",
         "boards": 1,
-        "change": 10.01,
+        "change": 9.93,
+        "industry": "一般零售",
+        "concepts": [
+          "一般零售"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "欧克科技",
+        "code": "001223",
+        "boards": 1,
+        "change": 9.99,
+        "industry": "自动化设",
+        "concepts": [
+          "自动化设"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "三联锻造",
+        "code": "001282",
+        "boards": 1,
+        "change": 9.98,
+        "industry": "汽车零部",
+        "concepts": [
+          "汽车零部"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "北大医药",
+        "code": "000788",
+        "boards": 1,
+        "change": 10.06,
         "industry": "化学制药",
         "concepts": [
           "化学制药"
@@ -729,35 +1323,68 @@
         "reason": ""
       },
       {
-        "name": "北新建材",
-        "code": "000786",
+        "name": "金帝股份",
+        "code": "603270",
         "boards": 1,
-        "change": 10.03,
-        "industry": "装修建材",
+        "change": 10.02,
+        "industry": "通用设备",
         "concepts": [
-          "装修建材"
+          "通用设备"
         ],
         "reason": ""
       },
       {
-        "name": "三棵树",
-        "code": "603737",
+        "name": "联芸科技",
+        "code": "688449",
         "boards": 1,
-        "change": 10.01,
-        "industry": "装修建材",
+        "change": 20.0,
+        "industry": "半导体",
         "concepts": [
-          "装修建材"
+          "半导体"
         ],
         "reason": ""
       },
       {
-        "name": "古越龙山",
-        "code": "600059",
+        "name": "航天电子",
+        "code": "600879",
         "boards": 1,
-        "change": 10.06,
-        "industry": "非白酒",
+        "change": 10.02,
+        "industry": "航天装备",
         "concepts": [
-          "非白酒"
+          "航天装备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "粤宏远Ａ",
+        "code": "000573",
+        "boards": 1,
+        "change": 10.11,
+        "industry": "房地产开",
+        "concepts": [
+          "房地产开"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "航天动力",
+        "code": "600343",
+        "boards": 1,
+        "change": 9.98,
+        "industry": "通用设备",
+        "concepts": [
+          "通用设备"
+        ],
+        "reason": ""
+      },
+      {
+        "name": "聚石化学",
+        "code": "688669",
+        "boards": 1,
+        "change": 19.99,
+        "industry": "塑料",
+        "concepts": [
+          "塑料"
         ],
         "reason": ""
       }
@@ -765,709 +1392,574 @@
   },
   "themes": [
     {
-      "name": "装修建材",
-      "limitUp": 4,
-      "maxBoard": 2,
-      "leaders": [
-        "华立股份",
-        "伟星新材",
-        "北新建材"
-      ]
-    },
-    {
-      "name": "IT服务Ⅱ",
-      "limitUp": 3,
-      "maxBoard": 3,
-      "leaders": [
-        "神州信息",
-        "岩山科技",
-        "竞业达"
-      ]
-    },
-    {
       "name": "通用设备",
-      "limitUp": 3,
-      "maxBoard": 1,
-      "leaders": [
-        "昆船智能",
-        "恒而达",
-        "夏厦精密"
-      ]
-    },
-    {
-      "name": "非白酒",
-      "limitUp": 3,
-      "maxBoard": 1,
-      "leaders": [
-        "会稽山",
-        "百润股份",
-        "古越龙山"
-      ]
-    },
-    {
-      "name": "计算机设",
-      "limitUp": 2,
-      "maxBoard": 3,
-      "leaders": [
-        "电科网安",
-        "盛视科技"
-      ]
-    },
-    {
-      "name": "家居用品",
-      "limitUp": 2,
+      "limitUp": 11,
       "maxBoard": 2,
       "leaders": [
-        "四通股份",
-        "麒盛科技"
+        "夏厦精密",
+        "泰嘉股份",
+        "利欧股份"
       ]
     },
     {
-      "name": "白色家电",
-      "limitUp": 2,
+      "name": "汽车零部",
+      "limitUp": 8,
       "maxBoard": 2,
       "leaders": [
-        "长虹美菱",
-        "惠而浦"
+        "新坐标",
+        "兆丰股份",
+        "圣龙股份"
       ]
     },
     {
-      "name": "其他电子",
-      "limitUp": 2,
+      "name": "房地产开",
+      "limitUp": 7,
       "maxBoard": 1,
       "leaders": [
-        "远 望 谷",
-        "深圳华强"
+        "荣丰控股",
+        "黑牡丹",
+        "光明地产"
       ]
     },
     {
-      "name": "造纸",
-      "limitUp": 2,
+      "name": "半导体",
+      "limitUp": 6,
       "maxBoard": 1,
       "leaders": [
-        "恒丰纸业",
-        "民丰特纸"
+        "诚邦股份",
+        "博通集成",
+        "瑞芯微"
       ]
     },
     {
-      "name": "医疗服务",
-      "limitUp": 2,
+      "name": "专用设备",
+      "limitUp": 5,
       "maxBoard": 1,
       "leaders": [
-        "创新医疗",
-        "澳洋健康"
+        "银宝山新",
+        "兰石重装",
+        "合锻智能"
       ]
     },
     {
       "name": "一般零售",
-      "limitUp": 2,
-      "maxBoard": 1,
+      "limitUp": 3,
+      "maxBoard": 2,
       "leaders": [
         "中央商场",
-        "家家悦"
+        "上海九百",
+        "南宁百货"
       ]
     },
     {
-      "name": "光学光电",
-      "limitUp": 1,
-      "maxBoard": 4,
+      "name": "通信服务",
+      "limitUp": 3,
+      "maxBoard": 1,
       "leaders": [
-        "华映科技"
+        "二六三",
+        "中嘉博创",
+        "梦网科技"
+      ]
+    },
+    {
+      "name": "航空装备",
+      "limitUp": 3,
+      "maxBoard": 1,
+      "leaders": [
+        "航发科技",
+        "博云新材",
+        "爱乐达"
+      ]
+    },
+    {
+      "name": "军工电子",
+      "limitUp": 3,
+      "maxBoard": 1,
+      "leaders": [
+        "奥普光电",
+        "四创电子",
+        "航天发展"
+      ]
+    },
+    {
+      "name": "消费电子",
+      "limitUp": 2,
+      "maxBoard": 3,
+      "leaders": [
+        "捷荣技术",
+        "国光电器"
+      ]
+    },
+    {
+      "name": "金属新材",
+      "limitUp": 2,
+      "maxBoard": 1,
+      "leaders": [
+        "鑫科材料",
+        "深圳新星"
+      ]
+    },
+    {
+      "name": "电网设备",
+      "limitUp": 2,
+      "maxBoard": 1,
+      "leaders": [
+        "远程股份",
+        "长城科技"
       ]
     }
   ],
   "lhb": [
     {
-      "name": "电科网安",
-      "code": "002268",
+      "name": "拓维信息",
+      "code": "002261",
+      "reason": "日振幅值达到15%的前5只证券",
+      "change": 7.76,
+      "buy": 1271191624.92,
+      "sell": 852932921.67,
+      "net": 418258703.25
+    },
+    {
+      "name": "利欧股份",
+      "code": "002131",
       "reason": "日涨幅偏离值达到7%的前5只证券",
-      "change": 9.99,
-      "buy": 664577549.9,
-      "sell": 419568526.26,
-      "net": 245009023.64
+      "change": 9.95,
+      "buy": 486172169.72,
+      "sell": 135947982.54,
+      "net": 350224187.18
+    },
+    {
+      "name": "华胜天成",
+      "code": "600410",
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+      "change": 4.49,
+      "buy": 1259406132.96,
+      "sell": 925176522.58,
+      "net": 334229610.38
+    },
+    {
+      "name": "猎奇智能",
+      "code": "301661",
+      "reason": "无价格涨跌幅限制的证券",
+      "change": 372.68,
+      "buy": 341522997.56,
+      "sell": 76370391.15,
+      "net": 265152606.41
     },
     {
       "name": "东方海洋",
       "code": "002086",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "change": 8.15,
-      "buy": 718745746.95,
-      "sell": 565291607.64,
-      "net": 153454139.31
-    },
-    {
-      "name": "中嘉博创",
-      "code": "000889",
-      "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
-      "change": -8.6,
-      "buy": 396174585.15,
-      "sell": 257419932.21,
-      "net": 138754652.94
-    },
-    {
-      "name": "北新建材",
-      "code": "000786",
       "reason": "日涨幅偏离值达到7%的前5只证券",
-      "change": 10.03,
-      "buy": 247588947.23,
-      "sell": 113521441.4,
-      "net": 134067505.83
+      "change": 9.98,
+      "buy": 438315080.96,
+      "sell": 321793179.54,
+      "net": 116521901.42
     },
     {
-      "name": "创新医疗",
-      "code": "002173",
-      "reason": "日涨幅偏离值达到7%的前5只证券",
-      "change": 10.01,
-      "buy": 233970464.02,
-      "sell": 106705505.02,
-      "net": 127264959
-    },
-    {
-      "name": "深圳华强",
-      "code": "000062",
-      "reason": "日涨幅偏离值达到7%的前5只证券",
-      "change": 10.01,
-      "buy": 521368842.61,
-      "sell": 414836868.7,
-      "net": 106531973.91
-    },
-    {
-      "name": "晶科科技",
-      "code": "601778",
-      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "change": 10.04,
-      "buy": 176152525,
-      "sell": 72801005.31,
-      "net": 103351519.69
-    },
-    {
-      "name": "楚天龙",
-      "code": "003040",
-      "reason": "日振幅值达到15%的前5只证券",
-      "change": 6.06,
-      "buy": 216902595.67,
-      "sell": 115591846.46,
-      "net": 101310749.21
-    },
-    {
-      "name": "证通电子",
-      "code": "002197",
+      "name": "东方海洋",
+      "code": "002086",
       "reason": "日换手率达到20%的前5只证券",
-      "change": 7.61,
-      "buy": 361247849.24,
-      "sell": 260722060.15,
-      "net": 100525789.09
+      "change": 9.98,
+      "buy": 438315080.96,
+      "sell": 321793179.54,
+      "net": 116521901.42
     },
     {
-      "name": "证通电子",
-      "code": "002197",
-      "reason": "日振幅值达到15%的前5只证券",
-      "change": 7.61,
-      "buy": 361247849.24,
-      "sell": 260722060.15,
-      "net": 100525789.09
+      "name": "科森科技",
+      "code": "603626",
+      "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+      "change": 7.14,
+      "buy": 291568245.46,
+      "sell": 185487331.38,
+      "net": 106080914.08
     },
     {
-      "name": "昆船智能",
-      "code": "301311",
-      "reason": "日涨幅达到15%的前5只证券",
-      "change": 20.02,
-      "buy": 158957258.42,
-      "sell": 72298646.22,
-      "net": 86658612.2
+      "name": "哈药股份",
+      "code": "600664",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+      "change": 10.06,
+      "buy": 355730868.56,
+      "sell": 269333942.99,
+      "net": 86396925.57
     },
     {
-      "name": "华宝股份",
-      "code": "300741",
-      "reason": "日涨幅达到15%的前5只证券",
-      "change": 20.01,
-      "buy": 134490493.75,
-      "sell": 52677621.52,
-      "net": 81812872.23
-    },
-    {
-      "name": "福晶科技",
-      "code": "002222",
-      "reason": "日跌幅偏离值达到7%的前5只证券",
-      "change": -9.99,
-      "buy": 412876772.21,
-      "sell": 334308324.4,
-      "net": 78568447.81
-    },
-    {
-      "name": "红太阳",
-      "code": "000525",
-      "reason": "日振幅值达到15%的前5只证券",
-      "change": -1.72,
-      "buy": 159412409.45,
-      "sell": 83885459.84,
-      "net": 75526949.61
-    },
-    {
-      "name": "世纪鼎利",
-      "code": "300050",
-      "reason": "日涨幅达到15%的前5只证券",
-      "change": 19.96,
-      "buy": 116804597.09,
-      "sell": 42691813,
-      "net": 74112784.09
+      "name": "电科网安",
+      "code": "002268",
+      "reason": "日涨幅偏离值达到7%的前5只证券",
+      "change": 10,
+      "buy": 429498276.14,
+      "sell": 343133078.12,
+      "net": 86365198.02
     },
     {
       "name": "中央商场",
       "code": "600280",
-      "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
-      "change": 10.03,
-      "buy": 96051987,
-      "sell": 29208157,
-      "net": 66843830
-    },
-    {
-      "name": "昆船智能",
-      "code": "301311",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券",
-      "change": 20.02,
-      "buy": 273461749.91,
-      "sell": 208556812.1,
-      "net": 64904937.81
-    },
-    {
-      "name": "金牛化工",
-      "code": "600722",
-      "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
-      "change": -10,
-      "buy": 166047182.08,
-      "sell": 102358545.43,
-      "net": 63688636.65
-    },
-    {
-      "name": "新华传媒",
-      "code": "600825",
-      "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
-      "change": -5.91,
-      "buy": 360012442.32,
-      "sell": 303216160.14,
-      "net": 56796282.18
-    },
-    {
-      "name": "江南化工",
-      "code": "002226",
-      "reason": "日跌幅偏离值达到7%的前5只证券",
-      "change": -10.05,
-      "buy": 241933949.89,
-      "sell": 189493535.73,
-      "net": 52440414.16
-    },
-    {
-      "name": "黑芝麻",
-      "code": "000716",
-      "reason": "日跌幅偏离值达到7%的前5只证券",
-      "change": -10.02,
-      "buy": 189785643.09,
-      "sell": 137426249.98,
-      "net": 52359393.11
-    },
-    {
-      "name": "捷荣技术",
-      "code": "002855",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "change": 9.98,
-      "buy": 83005389,
-      "sell": 39667459,
-      "net": 43337930
-    },
-    {
-      "name": "长虹美菱",
-      "code": "000521",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "change": 9.96,
-      "buy": 164128988,
-      "sell": 122121673.2,
-      "net": 42007314.8
-    },
-    {
-      "name": "华映科技",
-      "code": "000536",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
-      "change": 10.08,
-      "buy": 359440622.4,
-      "sell": 319419474.48,
-      "net": 40021147.92
-    },
-    {
-      "name": "天圣制药",
-      "code": "002872",
-      "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
-      "change": -7.73,
-      "buy": 173761791.5,
-      "sell": 134415672.48,
-      "net": 39346119.02
-    },
-    {
-      "name": "家家悦",
-      "code": "603708",
-      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "change": 10.05,
-      "buy": 72226054.07,
-      "sell": 33192094.63,
-      "net": 39033959.44
-    },
-    {
-      "name": "冰山冷热",
-      "code": "000530",
-      "reason": "日跌幅偏离值达到7%的前5只证券",
-      "change": -9.99,
-      "buy": 222713152.96,
-      "sell": 188365226.08,
-      "net": 34347926.88
-    },
-    {
-      "name": "民丰特纸",
-      "code": "600235",
-      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "change": 10.1,
-      "buy": 69745886.95,
-      "sell": 42132907.62,
-      "net": 27612979.33
-    },
-    {
-      "name": "华立股份",
-      "code": "603038",
       "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "change": 10.03,
-      "buy": 64156125,
-      "sell": 36855074.99,
-      "net": 27301050.01
+      "change": 10.06,
+      "buy": 120114791,
+      "sell": 38481485,
+      "net": 81633306
     },
     {
-      "name": "盛剑科技",
-      "code": "603324",
-      "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
-      "change": -10.01,
-      "buy": 143814674.6,
-      "sell": 117534106.1,
-      "net": 26280568.5
-    },
-    {
-      "name": "恒而达",
-      "code": "300946",
-      "reason": "日涨幅达到15%的前5只证券",
-      "change": 20.01,
-      "buy": 70004437.3,
-      "sell": 45900318.68,
-      "net": 24104118.62
-    },
-    {
-      "name": "华映科技",
-      "code": "000536",
-      "reason": "日涨幅偏离值达到7%的前5只证券",
-      "change": 10.08,
-      "buy": 236971667.33,
-      "sell": 217933336.17,
-      "net": 19038331.16
-    },
-    {
-      "name": "国仪公司",
-      "code": "688828",
-      "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
-      "change": -16.22,
-      "buy": 69677975.21,
-      "sell": 51770076.73,
-      "net": 17907898.48
-    },
-    {
-      "name": "菲沃泰",
-      "code": "688371",
-      "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
-      "change": -16.78,
-      "buy": 85545833.5,
-      "sell": 71093191.39,
-      "net": 14452642.11
-    },
-    {
-      "name": "真视通",
-      "code": "002771",
-      "reason": "日换手率达到20%的前5只证券",
-      "change": 4.86,
-      "buy": 70828527,
-      "sell": 57689923.6,
-      "net": 13138603.4
-    },
-    {
-      "name": "文投控股",
-      "code": "600715",
-      "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
-      "change": -7.62,
-      "buy": 349664808,
-      "sell": 338966477.43,
-      "net": 10698330.57
-    },
-    {
-      "name": "四通股份",
-      "code": "603838",
-      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "change": 10.03,
-      "buy": 12882973.45,
-      "sell": 3777127.45,
-      "net": 9105846
+      "name": "好当家",
+      "code": "600467",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+      "change": 10.07,
+      "buy": 156062675.42,
+      "sell": 79670627.01,
+      "net": 76392048.41
     },
     {
       "name": "吉大正元",
       "code": "003029",
       "reason": "日振幅值达到15%的前5只证券",
-      "change": 0.05,
-      "buy": 136109175.81,
-      "sell": 128036296.95,
-      "net": 8072878.86
+      "change": 6.08,
+      "buy": 181567376.21,
+      "sell": 110513465.54,
+      "net": 71053910.67
     },
     {
-      "name": "菊乐股份",
-      "code": "920309",
-      "reason": "当日换手率达到20%的前5只股票",
-      "change": 5.74,
-      "buy": 20865385.26,
-      "sell": 12834684.93,
-      "net": 8030700.33
-    },
-    {
-      "name": "盛剑科技",
-      "code": "603324",
-      "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
-      "change": -10.01,
-      "buy": 33071137,
-      "sell": 26520177.9,
-      "net": 6550959.1
-    },
-    {
-      "name": "领湃科技",
-      "code": "300530",
-      "reason": "日跌幅达到15%的前5只证券",
-      "change": -15.52,
-      "buy": 49573396.35,
-      "sell": 45087612.83,
-      "net": 4485783.52
-    },
-    {
-      "name": "*ST九鼎",
-      "code": "600053",
+      "name": "中央商场",
+      "code": "600280",
       "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
-      "change": 10.09,
-      "buy": 5341822,
-      "sell": 4510920.35,
-      "net": 830901.65
+      "change": 10.06,
+      "buy": 80144621,
+      "sell": 13606390,
+      "net": 66538231
     },
     {
-      "name": "*ST瑞茂",
-      "code": "600180",
+      "name": "金健米业",
+      "code": "600127",
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+      "change": 6.05,
+      "buy": 253988107.55,
+      "sell": 187675853.79,
+      "net": 66312253.76
+    },
+    {
+      "name": "华翔股份",
+      "code": "603112",
       "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "change": 7.87,
-      "buy": 6055221.32,
-      "sell": 6318472.44,
-      "net": -263251.12
+      "change": 9.98,
+      "buy": 264008554.84,
+      "sell": 204339053.47,
+      "net": 59669501.37
+    },
+    {
+      "name": "格尔软件",
+      "code": "603232",
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+      "change": 2.58,
+      "buy": 273069252.38,
+      "sell": 213761927.16,
+      "net": 59307325.22
+    },
+    {
+      "name": "旋极信息",
+      "code": "300324",
+      "reason": "日换手率达到30%的前5只证券",
+      "change": 9.02,
+      "buy": 307883285.91,
+      "sell": 248826181.37,
+      "net": 59057104.54
+    },
+    {
+      "name": "上海艾录",
+      "code": "301062",
+      "reason": "日涨幅达到15%的前5只证券",
+      "change": 19.97,
+      "buy": 82723195,
+      "sell": 27924983.54,
+      "net": 54798211.46
+    },
+    {
+      "name": "中京电子",
+      "code": "002579",
+      "reason": "日换手率达到20%的前5只证券",
+      "change": -1.47,
+      "buy": 296503856.83,
+      "sell": 242373207.05,
+      "net": 54130649.78
+    },
+    {
+      "name": "海天瑞声",
+      "code": "688787",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+      "change": 20.0,
+      "buy": 140401984.62,
+      "sell": 86613934.33,
+      "net": 53788050.29
+    },
+    {
+      "name": "创益通",
+      "code": "300991",
+      "reason": "日涨幅达到15%的前5只证券",
+      "change": 20.01,
+      "buy": 83175010.45,
+      "sell": 32231561.52,
+      "net": 50943448.93
+    },
+    {
+      "name": "新坐标",
+      "code": "603040",
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "change": 9.99,
+      "buy": 182193798.41,
+      "sell": 139743753.01,
+      "net": 42450045.4
+    },
+    {
+      "name": "爱乐达",
+      "code": "300696",
+      "reason": "日涨幅达到15%的前5只证券",
+      "change": 20,
+      "buy": 88431863.12,
+      "sell": 47860706,
+      "net": 40571157.12
+    },
+    {
+      "name": "新疆火炬",
+      "code": "603080",
+      "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+      "change": 10.0,
+      "buy": 100208351,
+      "sell": 60882716,
+      "net": 39325635
+    },
+    {
+      "name": "鑫科材料",
+      "code": "600255",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+      "change": 10.08,
+      "buy": 51036504,
+      "sell": 12226200,
+      "net": 38810304
+    },
+    {
+      "name": "光洋股份",
+      "code": "002708",
+      "reason": "日涨幅偏离值达到7%的前5只证券",
+      "change": 9.99,
+      "buy": 446024711,
+      "sell": 408012371.51,
+      "net": 38012339.49
+    },
+    {
+      "name": "华辰装备",
+      "code": "300809",
+      "reason": "日涨幅达到15%的前5只证券",
+      "change": 20.01,
+      "buy": 92824841.45,
+      "sell": 58293154.92,
+      "net": 34531686.53
+    },
+    {
+      "name": "兆丰股份",
+      "code": "300695",
+      "reason": "日涨幅达到15%的前5只证券",
+      "change": 20,
+      "buy": 126718174,
+      "sell": 94712700.27,
+      "net": 32005473.73
+    },
+    {
+      "name": "华宝股份",
+      "code": "300741",
+      "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券",
+      "change": 12.38,
+      "buy": 240146762.09,
+      "sell": 210564242.86,
+      "net": 29582519.23
+    },
+    {
+      "name": "新疆火炬",
+      "code": "603080",
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "change": 10.0,
+      "buy": 117573788,
+      "sell": 89373178,
+      "net": 28200610
+    },
+    {
+      "name": "荣联科技",
+      "code": "002642",
+      "reason": "日换手率达到20%的前5只证券",
+      "change": -8.55,
+      "buy": 312354588.5,
+      "sell": 287081887.5,
+      "net": 25272701
+    },
+    {
+      "name": "闽发铝业",
+      "code": "002578",
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+      "change": 6.61,
+      "buy": 348785274.05,
+      "sell": 325290607.28,
+      "net": 23494666.77
+    },
+    {
+      "name": "聚石化学",
+      "code": "688669",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+      "change": 19.99,
+      "buy": 68023736.17,
+      "sell": 44668931.75,
+      "net": 23354804.42
+    },
+    {
+      "name": "保龄宝",
+      "code": "002286",
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+      "change": 8.15,
+      "buy": 204729151.4,
+      "sell": 183619317.64,
+      "net": 21109833.76
+    },
+    {
+      "name": "敏芯股份",
+      "code": "688286",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+      "change": 18.39,
+      "buy": 135650883.65,
+      "sell": 115838647.22,
+      "net": 19812236.43
+    },
+    {
+      "name": "天元智能",
+      "code": "603273",
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "change": 9.99,
+      "buy": 40412342.62,
+      "sell": 23009223.24,
+      "net": 17403119.38
+    },
+    {
+      "name": "北特科技",
+      "code": "603009",
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "change": 10,
+      "buy": 806313950.21,
+      "sell": 792000361.44,
+      "net": 14313588.77
+    },
+    {
+      "name": "奥精医疗",
+      "code": "688613",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+      "change": 19.93,
+      "buy": 37853285.75,
+      "sell": 30833214.9,
+      "net": 7020070.85
+    },
+    {
+      "name": "*ST启环",
+      "code": "000826",
+      "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+      "change": -10.61,
+      "buy": 19032714.94,
+      "sell": 14481989.45,
+      "net": 4550725.49
     },
     {
       "name": "南方乳业",
       "code": "920196",
       "reason": "当日换手率达到20%的前5只股票",
-      "change": 6.23,
-      "buy": 14929259.54,
-      "sell": 15209595.67,
-      "net": -280336.130000001
+      "change": 5.12,
+      "buy": 21301337.26,
+      "sell": 19485490.52,
+      "net": 1815846.74
     },
     {
-      "name": "*ST九鼎",
-      "code": "600053",
-      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "change": 10.09,
-      "buy": 10930759,
-      "sell": 11787015.95,
-      "net": -856256.949999999
+      "name": "*ST开元",
+      "code": "300338",
+      "reason": "日跌幅达到15%的前5只证券",
+      "change": -20,
+      "buy": 3315140,
+      "sell": 3275460,
+      "net": 39680
     },
     {
-      "name": "浙江东方",
-      "code": "600120",
-      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
-      "change": 3.48,
-      "buy": 295599951.93,
-      "sell": 296548217.18,
-      "net": -948265.25
+      "name": "*ST启环",
+      "code": "000826",
+      "reason": "严重异常期间日收盘价格跌幅偏离值累计达到50%的证券",
+      "change": -10.61,
+      "buy": 1088271812.34,
+      "sell": 1088271812.34,
+      "net": 0
+    },
+    {
+      "name": "*ST开元",
+      "code": "300338",
+      "reason": "严重异常期间日收盘价格跌幅偏离值累计达到50%的证券",
+      "change": -20,
+      "buy": 567507679.17,
+      "sell": 567507679.17,
+      "net": 0
+    },
+    {
+      "name": "*ST田野",
+      "code": "920023",
+      "reason": "当日收盘价跌幅达到-20%的前5只股票",
+      "change": -30,
+      "buy": 655643.8,
+      "sell": 1090449.5,
+      "net": -434805.7
+    },
+    {
+      "name": "全筑股份",
+      "code": "603030",
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+      "change": -9.19,
+      "buy": 43119683,
+      "sell": 43842821,
+      "net": -723138
+    },
+    {
+      "name": "*ST瑞茂",
+      "code": "600180",
+      "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+      "change": -10.42,
+      "buy": 2609162,
+      "sell": 4773618.4,
+      "net": -2164456.4
+    },
+    {
+      "name": "*ST利达",
+      "code": "603828",
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+      "change": 10.07,
+      "buy": 5460775,
+      "sell": 7710970.95,
+      "net": -2250195.95
+    },
+    {
+      "name": "*ST启环",
+      "code": "000826",
+      "reason": "日跌幅偏离值达到7%的前5只证券",
+      "change": -10.61,
+      "buy": 9185966,
+      "sell": 11529504.65,
+      "net": -2343538.65
     },
     {
       "name": "*ST东珠",
       "code": "603359",
-      "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
-      "change": -9.78,
-      "buy": 4949989,
-      "sell": 6403409,
-      "net": -1453420
-    },
-    {
-      "name": "罗曼股份",
-      "code": "605289",
-      "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
-      "change": -8.78,
-      "buy": 92959923.31,
-      "sell": 96667436.98,
-      "net": -3707513.67
-    },
-    {
-      "name": "汉鑫科技",
-      "code": "920092",
-      "reason": "当日换手率达到20%的前5只股票",
-      "change": -3.6,
-      "buy": 56695369.61,
-      "sell": 61147477.24,
-      "net": -4452107.63
-    },
-    {
-      "name": "匠心家居",
-      "code": "301061",
-      "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券",
-      "change": 19.06,
-      "buy": 118142430.18,
-      "sell": 122602866.46,
-      "net": -4460436.27999999
-    }
-  ],
-  "top_gainers": [
-    {
-      "name": "三未信安",
-      "code": "688489",
-      "price": 47.1,
-      "change_10d": 74.7,
-      "logic": "计算机设备 / -，近期活跃"
-    },
-    {
-      "name": "格尔软件",
-      "code": "603232",
-      "price": 21.31,
-      "change_10d": 50.92,
-      "logic": "软件开发 / -，4连板"
-    },
-    {
-      "name": "兴图新科",
-      "code": "688081",
-      "price": 28.52,
-      "change_10d": 48.7,
-      "logic": "军工电子Ⅱ / -，近期活跃"
-    },
-    {
-      "name": "深圳华强",
-      "code": "000062",
-      "price": 29.34,
-      "change_10d": 44.96,
-      "logic": "其他电子Ⅱ / -，1连板"
-    },
-    {
-      "name": "常山北明",
-      "code": "000158",
-      "price": 23.72,
-      "change_10d": 41.19,
-      "logic": "IT服务Ⅱ / -，近期活跃"
-    },
-    {
-      "name": "华映科技",
-      "code": "000536",
-      "price": 4.37,
-      "change_10d": 40.97,
-      "logic": "光学光电子 / -，4连板"
-    },
-    {
-      "name": "神州信息",
-      "code": "000555",
-      "price": 12.98,
-      "change_10d": 40.48,
-      "logic": "IT服务Ⅱ / -，3连板"
-    },
-    {
-      "name": "山石网科",
-      "code": "688030",
-      "price": 18.65,
-      "change_10d": 40.23,
-      "logic": "软件开发 / -，近期活跃"
-    },
-    {
-      "name": "青海春天",
-      "code": "600381",
-      "price": 5.89,
-      "change_10d": 39.57,
-      "logic": "食品加工 / -，近期活跃"
-    },
-    {
-      "name": "电科网安",
-      "code": "002268",
-      "price": 18.6,
-      "change_10d": 37.78,
-      "logic": "计算机设备 / -，3连板"
-    },
-    {
-      "name": "昆船智能",
-      "code": "301311",
-      "price": 20.2,
-      "change_10d": 37.32,
-      "logic": "通用设备 / -，1连板"
-    },
-    {
-      "name": "博菲电气",
-      "code": "001255",
-      "price": 28.06,
-      "change_10d": 36.55,
-      "logic": "塑料 / -，3连板"
+      "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+      "change": -9.64,
+      "buy": 2168524,
+      "sell": 5479200,
+      "net": -3310676
     },
     {
       "name": "大唐电信",
       "code": "600198",
-      "price": 8.34,
-      "change_10d": 35.17,
-      "logic": "通信设备 / -，近期活跃"
-    },
-    {
-      "name": "国芯科技",
-      "code": "688262",
-      "price": 33.11,
-      "change_10d": 34.16,
-      "logic": "半导体 / -，近期活跃"
-    },
-    {
-      "name": "荣联科技",
-      "code": "002642",
-      "price": 13.45,
-      "change_10d": 33.43,
-      "logic": "IT服务Ⅱ / -，近期活跃"
-    },
-    {
-      "name": "吉大正元",
-      "code": "003029",
-      "price": 21.89,
-      "change_10d": 31.55,
-      "logic": "软件开发 / -，近期活跃"
-    },
-    {
-      "name": "拓维信息",
-      "code": "002261",
-      "price": 33.0,
-      "change_10d": 30.07,
-      "logic": "软件开发 / -，近期活跃"
-    },
-    {
-      "name": "证通电子",
-      "code": "002197",
-      "price": 10.89,
-      "change_10d": 27.52,
-      "logic": "计算机设备 / -，近期活跃"
-    },
-    {
-      "name": "东华软件",
-      "code": "002065",
-      "price": 7.99,
-      "change_10d": 27.43,
-      "logic": "IT服务Ⅱ / -，近期活跃"
-    },
-    {
-      "name": "四川长虹",
-      "code": "600839",
-      "price": 9.26,
-      "change_10d": 27.02,
-      "logic": "黑色家电 / -，近期活跃"
+      "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+      "change": -9.95,
+      "buy": 27161279,
+      "sell": 30891567.36,
+      "net": -3730288.36
     }
-  ]
+  ],
+  "top_gainers": []
 }
